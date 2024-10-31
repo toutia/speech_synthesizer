@@ -33,7 +33,7 @@ class TTSPipe(object):
         self.audio_encoding = ra.AudioEncoding.LINEAR_PCM
         self._buff = queue.Queue()
         self.closed = False
-        self._flusher = bytes(np.zeros(dtype=np.int16, shape=(self.sample_rate, 1)))  # Silence audio
+        self._flusher = bytes(np.zeros(dtype=np.int16, shape=(self.sample_rate//2, 1)))  # Silence audio
         self.current_tts_duration = 0
         
     def start(self):
@@ -64,12 +64,12 @@ class TTSPipe(object):
         self.start()
         wav_header = self.gen_wav_header(self.sample_rate, 16, 1, 0)
         yield bytes(wav_header)
-        flush_count = 0
+        flush_count=0
         while not self.closed:
             if not self._buff.empty():  # Enter if queue/buffer is not empty.
                 try:
                     text = self._buff.get(block=True, timeout=0)
-                    print("ttspipe", text)
+                    print("ttspipe",text)
                     if self.verbose:
                         print('[Riva TTS] Pronounced Text: ', text)
                     req = rtts.SynthesizeSpeechRequest()
@@ -83,7 +83,7 @@ class TTSPipe(object):
                     duration = 0
                     self.current_tts_duration = 0
                     responses = self.tts_client.SynthesizeOnline(req)
-
+                    yield self._flusher
                     for resp in responses:
                         datalen = len(resp.audio) // 2
                         data16 = np.ndarray(buffer=resp.audio, dtype=np.int16, shape=(datalen, 1))
@@ -95,13 +95,14 @@ class TTSPipe(object):
                             print(f'[Riva TTS] Duration of audio is: {duration}')
                         
                         yield speech
+                        
                 except Exception as e:
                     print('[Riva TTS] ERROR:')
                     print(str(e))
                 flush_count = 5
                 continue
             # To flush out remaining audio from client buffer
-            if flush_count > 0:
+            elif  flush_count > 0:
                 yield self._flusher
                 flush_count -= 1
                 continue

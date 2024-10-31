@@ -45,7 +45,7 @@ def start_gstreamer():
             # Create a GStreamer buffer for the audio data
             buffer = Gst.Buffer.new_allocate(None, len(audio_data), None)
             buffer.fill(0, audio_data)
-            buffer.duration = Gst.SECOND  # Adjust duration
+            buffer.duration = Gst.SECOND  * (len(audio_data) / (SAMPLE_RATE *2))     # Adjust duration
             
             # Push the audio buffer into the appsrc element
             appsrc.emit("push-buffer", buffer)
