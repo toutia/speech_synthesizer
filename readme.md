@@ -1,1 +1,1 @@
-python   speech_synthesizer.py --text="what about a seconf test do you fee confident about it "   --voice="English-US.Female-1"   --play-audio  --stream
+python   speech_synthesizer.py 
