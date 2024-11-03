@@ -66,6 +66,7 @@ gstreamer_thread.start()
 def synthesize():
     data = request.json
     text = data.get('text')
+    print(text)
     voice = data.get('voice', 'English-US.Female-1')
     language_code = data.get('language_code', 'en-US')
 
@@ -91,4 +92,4 @@ def cleanup():
 atexit.register(cleanup)
 
 if __name__ == '__main__':
-    app.run(debug=False)
+    app.run(debug=False, port=5010)
