@@ -1,0 +1,31 @@
+ * Serving Flask app 'speech_synthesizer'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5010
+[33mPress CTRL+C to quit[0m
+[Riva TTS] Creating Stream TTS channel: localhost:50051
+Hello! I am Nova, your voice assistant. How can I assist you today? Feel free to ask for help with anything you need.
+127.0.0.1 - - [15/Nov/2024 10:05:52] "POST /synthesize HTTP/1.1" 200 -
+ttspipe Hello! I am Nova, your voice assistant. How can I assist you today? Feel free to ask for help with anything you need.
+[Riva TTS] Pronounced Text:  Hello! I am Nova, your voice assistant. How can I assist you today? Feel free to ask for help with anything you need.
+[Riva TTS] Starting TTS streaming
+[Riva TTS] Duration of audio is: 0.9229931972789116
+[Riva TTS] Duration of audio is: 1.8459863945578232
+[Riva TTS] Duration of audio is: 2.768979591836735
+Hello! I am Nova, your voice assistant. How can I assist you today? Feel free to ask for help with anything you need.
+127.0.0.1 - - [12/Nov/2024 23:33:50] "POST /synthesize HTTP/1.1" 200 -
+0.0.1 - - [12/Nov/2024 23:08:53] "POST /synthesize HTTP/1.1" 200 -
+Alright, I will not  proceed with finding the None.
+127.0.0.1 - - [12/Nov/2024 23:09:23] "POST /synthesize HTTP/1.1" 200 -
+Hi there! What can I do for you?
+127.0.0.1 - - [12/Nov/2024 23:09:34] "POST /synthesize HTTP/1.1" 200 -
+Hello! I am Nova, your voice assistant. How can I assist you today? Feel free to ask for help with anything you need.
+127.0.0.1 - - [12/Nov/2024 23:10:29] "POST /synthesize HTTP/1.1" 200 -
+Alright, I will not  proceed with finding the None.
+127.0.0.1 - - [12/Nov/2024 23:10:32] "POST /synthesize HTTP/1.1" 200 -
+Hello! How can I help you today?
+127.0.0.1 - - [12/Nov/2024 23:10:40] "POST /synthesize HTTP/1.1" 200 -
+Hello! What would you like to know?
+127.0.0.1 - - [12/Nov/2024 23:10:48] "POST /synthesize HTTP/1.1" 200 -
+I'm not able to help with that right now, but feel free to ask me something else!
+127.0.0.1 - - [12/Nov/2024 23:10:53] "POST /synthesize HTTP/1.1" 200 -
