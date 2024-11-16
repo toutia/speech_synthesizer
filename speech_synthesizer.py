@@ -24,7 +24,7 @@ SAMPLE_RATE = 44100  # Sample rate for audio
 # Set up GStreamer pipeline for audio playback
 def start_gstreamer():
     pipeline = Gst.parse_launch(
-        "appsrc name=appsrc ! audioconvert ! audioresample ! queue ! pulsesink"
+        "appsrc name=appsrc ! audioconvert ! audioresample ! queue ! pulsesink "
     )
     appsrc = pipeline.get_by_name("appsrc")
     

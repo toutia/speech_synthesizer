@@ -1,19 +1,23 @@
 [Unit]
 Description=Python Speech Synthesizer Service
+After=bluetooth.service
 After=triton_manager.service 
 Requires=triton_manager.service
 
 [Service]
+Environment=XDG_RUNTIME_DIR="/run/user/1000"
+Environment=DBUS_SESSION_BUS_ADDRESS="unix:path=/run/user/1000/bus"
+ExecStartPre=/usr/bin/bash /home/touti/dev/system_initiator/output_device_setup.sh
 ExecStart=/home/touti/dev/speech_synthesizer/.venv_ss/bin/python3 /home/touti/dev/speech_synthesizer/speech_synthesizer.py
 WorkingDirectory=/home/touti/dev/speech_synthesizer/
-Restart=always
+Restart=on-failure
 User=touti
 Environment=PYTHONUNBUFFERED=1
 
 
 # Logging settings (overwrite log file on each start)
-StandardOutput=file:/home/touti/dev/speech_synthesizer/speech_synthesizer.log
-StandardError=file:/home/touti/dev/speech_synthesizer/speech_synthesizer.log
+StandardOutput=truncate:/home/touti/dev/speech_synthesizer/speech_synthesizer.log
+StandardError=truncate:/home/touti/dev/speech_synthesizer/speech_synthesizer.log
 
 
 [Install]

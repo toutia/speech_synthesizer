@@ -5,27 +5,61 @@
 [33mPress CTRL+C to quit[0m
 [Riva TTS] Creating Stream TTS channel: localhost:50051
 Hello! I am Nova, your voice assistant. How can I assist you today? Feel free to ask for help with anything you need.
-127.0.0.1 - - [15/Nov/2024 10:05:52] "POST /synthesize HTTP/1.1" 200 -
+127.0.0.1 - - [16/Nov/2024 20:59:46] "POST /synthesize HTTP/1.1" 200 -
 ttspipe Hello! I am Nova, your voice assistant. How can I assist you today? Feel free to ask for help with anything you need.
 [Riva TTS] Pronounced Text:  Hello! I am Nova, your voice assistant. How can I assist you today? Feel free to ask for help with anything you need.
 [Riva TTS] Starting TTS streaming
 [Riva TTS] Duration of audio is: 0.9229931972789116
 [Riva TTS] Duration of audio is: 1.8459863945578232
 [Riva TTS] Duration of audio is: 2.768979591836735
-Hello! I am Nova, your voice assistant. How can I assist you today? Feel free to ask for help with anything you need.
-127.0.0.1 - - [12/Nov/2024 23:33:50] "POST /synthesize HTTP/1.1" 200 -
-0.0.1 - - [12/Nov/2024 23:08:53] "POST /synthesize HTTP/1.1" 200 -
-Alright, I will not  proceed with finding the None.
-127.0.0.1 - - [12/Nov/2024 23:09:23] "POST /synthesize HTTP/1.1" 200 -
-Hi there! What can I do for you?
-127.0.0.1 - - [12/Nov/2024 23:09:34] "POST /synthesize HTTP/1.1" 200 -
-Hello! I am Nova, your voice assistant. How can I assist you today? Feel free to ask for help with anything you need.
-127.0.0.1 - - [12/Nov/2024 23:10:29] "POST /synthesize HTTP/1.1" 200 -
-Alright, I will not  proceed with finding the None.
-127.0.0.1 - - [12/Nov/2024 23:10:32] "POST /synthesize HTTP/1.1" 200 -
-Hello! How can I help you today?
-127.0.0.1 - - [12/Nov/2024 23:10:40] "POST /synthesize HTTP/1.1" 200 -
-Hello! What would you like to know?
-127.0.0.1 - - [12/Nov/2024 23:10:48] "POST /synthesize HTTP/1.1" 200 -
-I'm not able to help with that right now, but feel free to ask me something else!
-127.0.0.1 - - [12/Nov/2024 23:10:53] "POST /synthesize HTTP/1.1" 200 -
+[Riva TTS] Duration of audio is: 3.6919727891156464
+[Riva TTS] Duration of audio is: 4.614965986394558
+[Riva TTS] Duration of audio is: 5.537959183673469
+[Riva TTS] Duration of audio is: 6.460952380952381
+[Riva TTS] Duration of audio is: 7.383945578231292
+[Riva TTS] Duration of audio is: 7.918004535147392
+Apologies, I didn't get that. Can you say it in a different way?
+127.0.0.1 - - [16/Nov/2024 21:00:02] "POST /synthesize HTTP/1.1" 200 -
+ttspipe Apologies, I didn't get that. Can you say it in a different way?
+[Riva TTS] Pronounced Text:  Apologies, I didn't get that. Can you say it in a different way?
+[Riva TTS] Starting TTS streaming
+[Riva TTS] Duration of audio is: 0.9229931972789116
+[Riva TTS] Duration of audio is: 1.8459863945578232
+[Riva TTS] Duration of audio is: 2.768979591836735
+[Riva TTS] Duration of audio is: 3.6919727891156464
+[Riva TTS] Duration of audio is: 4.040272108843538
+Are you looking for phone? Please confirm.
+127.0.0.1 - - [16/Nov/2024 21:00:10] "POST /synthesize HTTP/1.1" 200 -
+ttspipe Are you looking for phone? Please confirm.
+[Riva TTS] Pronounced Text:  Are you looking for phone? Please confirm.
+[Riva TTS] Starting TTS streaming
+[Riva TTS] Duration of audio is: 0.9229931972789116
+[Riva TTS] Duration of audio is: 1.8459863945578232
+[Riva TTS] Duration of audio is: 2.5425850340136056
+Looking for the phone. Move around slowly to help me locate it.
+127.0.0.1 - - [16/Nov/2024 21:00:17] "POST /synthesize HTTP/1.1" 200 -
+ttspipe Looking for the phone. Move around slowly to help me locate it.
+[Riva TTS] Pronounced Text:  Looking for the phone. Move around slowly to help me locate it.
+[Riva TTS] Starting TTS streaming
+[Riva TTS] Duration of audio is: 0.9229931972789116
+[Riva TTS] Duration of audio is: 1.8459863945578232
+[Riva TTS] Duration of audio is: 2.768979591836735
+[Riva TTS] Duration of audio is: 3.6919727891156464
+[Riva TTS] Duration of audio is: 4.330521541950113
+Object finder has been stopped.
+127.0.0.1 - - [16/Nov/2024 21:00:43] "POST /synthesize HTTP/1.1" 200 -
+ttspipe Object finder has been stopped.
+[Riva TTS] Pronounced Text:  Object finder has been stopped.
+[Riva TTS] Starting TTS streaming
+[Riva TTS] Duration of audio is: 0.9229931972789116
+[Riva TTS] Duration of audio is: 1.8459863945578232
+[Riva TTS] Duration of audio is: 2.078185941043084
+Hi! I'm here to help. What do you need assistance with?
+127.0.0.1 - - [16/Nov/2024 21:01:16] "POST /synthesize HTTP/1.1" 200 -
+ttspipe Hi! I'm here to help. What do you need assistance with?
+[Riva TTS] Pronounced Text:  Hi! I'm here to help. What do you need assistance with?
+[Riva TTS] Starting TTS streaming
+[Riva TTS] Duration of audio is: 0.9229931972789116
+[Riva TTS] Duration of audio is: 1.8459863945578232
+[Riva TTS] Duration of audio is: 2.768979591836735
+[Riva TTS] Duration of audio is: 3.4771882086167802
