@@ -1,1 +1,0 @@
-python   speech_synthesizer.py 
