@@ -29,7 +29,8 @@ class TTSClientNode(Node):
         self.get_logger().info("TTSClientNode initialized. Waiting for transcripts...")
 
     def transcript_callback(self, msg: String):
-        text = msg.data.strip()
+        language_code, text = msg.data.split(":")
+        text = text.strip()
         if not text:
             return
 
@@ -37,7 +38,7 @@ class TTSClientNode(Node):
 
         # Prepare Triton input
         text_array = np.array([text], dtype=np.object_)
-        language_array = np.array(["fr"], dtype=np.object_)
+        language_array = np.array([language_code], dtype=np.object_)
 
         inputs = [
             grpcclient.InferInput(
